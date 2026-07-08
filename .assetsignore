@@ -1,0 +1,11 @@
+node_modules
+node_modules/**
+.wrangler
+.wrangler/**
+.git
+.git/**
+*.log
+npm-debug.log*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock

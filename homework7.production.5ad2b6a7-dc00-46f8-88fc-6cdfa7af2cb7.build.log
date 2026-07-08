@@ -1,0 +1,28 @@
+2026-07-08T03:12:51.852Z	Initializing build environment...
+2026-07-08T03:12:53.815Z	Success: Finished initializing build environment
+2026-07-08T03:12:54.360Z	Cloning repository...
+2026-07-08T03:12:56.543Z	No build output detected to cache. Skipping.
+2026-07-08T03:12:56.544Z	No dependencies detected to cache. Skipping.
+2026-07-08T03:12:56.547Z	Detected the following tools from environment: 
+2026-07-08T03:12:56.643Z	Executing user deploy command: npx wrangler deploy
+2026-07-08T03:12:59.692Z	npm warn exec The following package was not found and will be installed: wrangler@4.108.0
+2026-07-08T03:13:11.323Z	
+2026-07-08T03:13:11.323Z	 ⛅️ wrangler 4.108.0
+2026-07-08T03:13:11.323Z	────────────────────
+2026-07-08T03:13:12.113Z	🌀 Building list of assets...
+2026-07-08T03:13:12.124Z	✨ Read 66 files from the assets directory /opt/buildhome/repo
+2026-07-08T03:13:12.139Z	🌀 Starting asset upload...
+2026-07-08T03:13:13.294Z	🌀 Found 1 new or modified static asset to upload. Proceeding with upload...
+2026-07-08T03:13:13.294Z	+ /wrangler.jsonc
+2026-07-08T03:13:13.855Z	Uploaded 1 of 1 asset
+2026-07-08T03:13:13.855Z	✨ Success! Uploaded 1 file (6 already uploaded) (0.56 sec)
+2026-07-08T03:13:13.855Z	
+2026-07-08T03:13:13.859Z	Total Upload: 0.33 KiB / gzip: 0.24 KiB
+2026-07-08T03:13:14.692Z	Uploaded homework7 (2.70 sec)
+2026-07-08T03:13:15.185Z	Deployed homework7 triggers (0.49 sec)
+2026-07-08T03:13:15.185Z	  https://homework7.madiyar-zhalgas.workers.dev
+2026-07-08T03:13:15.185Z	Current Version ID: e35bf050-f3be-4d37-b859-dc9649ab41b4
+2026-07-08T03:13:15.188Z	
+2026-07-08T03:13:15.188Z	Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
+2026-07-08T03:13:15.312Z	Success: Deploy command completed
+2026-07-08T03:13:15.403Z	✨ Success! Build completed.
